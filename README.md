@@ -41,7 +41,7 @@ nobody reminded them.
 
 ## Live web app
 
-Live link coming soon (Vercel deploy is a publish step).
+Live web app: https://carcare-tau.vercel.app
 
 ## Design
 
